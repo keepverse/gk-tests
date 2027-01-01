@@ -42,3 +42,7 @@ and the seal exists precisely to make that a stated rule rather than an accident
 pattern matching. An earlier version of this file instead described the ownership
 question as open; it was settled by the seal before this repository ever held a
 suite.
+
+## Contributing
+
+Issues and pull requests are welcome: [contributing guide](https://github.com/keepverse/gestatome-workspace/blob/main/CONTRIBUTING.md).
